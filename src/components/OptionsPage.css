@@ -1,0 +1,42 @@
+.options-page {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 40px;
+  text-align: center;
+}
+
+.option {
+  height: 200px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.3s ease;
+}
+
+.option:hover {
+  transform: scale(1.05);
+}
+
+/* Backgrounds */
+.books {
+  background-image: url("/image.png");
+}
+
+.dresses {
+  background-image: url("/dresses.png");
+}
+
+.labcoats {
+  background-image: url("/labcoat.png");
+}
+
+.electronics {
+  background-image: url("/laptop.png");
+}
