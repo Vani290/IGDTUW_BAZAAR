@@ -45,7 +45,7 @@ function CategoryPage() {
       console.log(`🔍 Fetching products for category: ${dbCategory}`);
       
       // Fetch from your backend with category filter
-      const response = await fetch(`http://localhost:5000/api/products?category=${dbCategory}`);
+      const response = await fetch(`https://igdtuw-bazaar-backend1.onrender.com/api/products?category=${dbCategory}`);
       
       if (!response.ok) {
         throw new Error('Failed to fetch products');

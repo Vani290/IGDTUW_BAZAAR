@@ -14,7 +14,7 @@ function ProductDetailsPage() {
       setLoading(true);
       try {
         // Fetching ONE specific product by its ID from the backend
-        const response = await fetch(`http://localhost:5000/api/products/${id}`);
+        const response = await fetch(`https://igdtuw-bazaar-backend1.onrender.com/api/products/${id}`);
         
         if (!response.ok) {
           throw new Error('Product not found or server error.');

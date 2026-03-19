@@ -30,11 +30,11 @@ function ProfilePage() {
   const fetchMyItems = async (userId) => {
     try {
       // Fetch all products
-      const productsRes = await fetch('http://localhost:5000/api/products');
+      const productsRes = await fetch('https://igdtuw-bazaar-backend1.onrender.com/api/products');
       const allProducts = await productsRes.json();
       
       // Fetch all shared items
-      const sharedRes = await fetch('http://localhost:5000/api/shared-items');
+      const sharedRes = await fetch('https://igdtuw-bazaar-backend1.onrender.com/api/shared-items');
       const allShared = await sharedRes.json();
       
       // Filter user's items (for now showing all - you can add user filtering)

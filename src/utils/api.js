@@ -1,7 +1,7 @@
 // src/utils/api.js
 // Helper file to connect with your backend
 
-const API_BASE_URL = process.env.REACT_APP_API_URL || 'http://localhost:5000';
+const API_BASE_URL = process.env.REACT_APP_API_URL || 'https://igdtuw-bazaar-backend1.onrender.com';
 
 // ============================================
 // PRODUCT APIs

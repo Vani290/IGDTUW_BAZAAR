@@ -24,7 +24,7 @@ function SharePage() {
 
   const fetchSharedItems = async () => {
     try {
-      const response = await fetch('http://localhost:5000/api/shared-items');
+      const response = await fetch('https://igdtuw-bazaar-backend1.onrender.com/api/shared-items');
       
       if (!response.ok) {
         throw new Error('Failed to fetch shared items');
@@ -53,7 +53,7 @@ function SharePage() {
     try {
       console.log('📤 Submitting shared item:', formData);
 
-      const response = await fetch('http://localhost:5000/api/shared-items', {
+      const response = await fetch('https://igdtuw-bazaar-backend1.onrender.com/api/shared-items', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
